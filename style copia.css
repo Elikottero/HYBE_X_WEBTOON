@@ -1,0 +1,263 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "exo", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.75;
+  }
+  
+  /*header*/
+  .navbar {
+    display: flex;
+    justify-content: flex-end; 
+    padding: 36px 80px 36px 55px;
+  } 
+  .home-logo-link {
+    padding: 36px 80px 36px 80px;
+    text-decoration: none;
+  }
+  .home-logo-img {
+    width: 112px;       
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+  
+  .home-logo-link:hover .home-logo-img {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+  /* come sono disposti I SINGOLI LINK */
+  .navlinks {
+    display: flex;
+    align-items: center;
+    gap: 215px; /* distanza tra un link e un altro */
+  }
+  
+  .navlinks a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "lores-12", sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.6px;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+  
+  .navlinks a:hover {
+    color: #FF1995;
+  }
+  
+  /* titoli */
+  .pagetitle {
+    font-family: "lores-12", sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-left: 25%;
+    margin-bottom: 54px;
+  }
+  
+  .titlepink {
+    color: #FF1995;
+  }
+  
+  .titlewhite {
+    color: #ffffff;
+  }
+  
+  .testo {
+    margin-left: 50%; 
+    max-width: 480px;
+  }
+  
+  /* Contenitore principale */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 20px 80px;
+  }
+  
+  /*come sono organizzate le card */
+  .cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+  
+  /*card */
+  .card {
+    text-decoration: none;
+    background-color: #f3f4f6;
+    color: #16181d;
+    width: 220px;
+    min-height: 450px;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: #ffffff;
+  }
+  
+  .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .card-body {
+    padding: 16px 14px 18px;
+    text-align: center;
+  }
+  
+  .card-body h3 {
+    font-family: "lores-12", sans-serif;
+    font-weight: 800;
+    font-size: 1.15rem;
+    line-height: 1.25;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    color: #FF1995;
+  }
+  
+  .card-body h3 span {
+    font-size: 0.85rem;
+    font-family: "exo", sans-serif;
+    font-weight: 400;
+    color: #000000;
+  }
+  
+  .card-body p {
+    font-size: 0.78rem;
+    color: #000000;
+    line-height: 1.45;
+  }
+  
+  /* sezione inferiore personaggi */
+  .characters-section {
+    max-width: 680px;
+    margin-left: 50%;
+    text-align: left;
+  }
+  
+  .characters-section h2 {
+    color: #ffffff;
+    font-family: "lores-12", sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+  }
+  .story-thumb {
+    float: left;
+    width: 280px;        
+    height: auto;
+    margin-right: 20px; 
+    margin-bottom: 10px; 
+  }
+  .series-list {
+    list-style: none;
+    text-align: left;
+  }
+  
+  .series-list li {
+    border-bottom: 1px solid #ffffff; /* linea, il "last child" sotto dice che l'ultimo non deve avere la decoration */
+  }
+  
+  .series-list li:last-child {
+    border-bottom: none;
+  }
+  
+  .series-list a {
+    display: block;
+    padding: 12px 6px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    transition: color 0.2s ease, padding-left 0.2s ease; 
+  }
+  
+  .series-list a::before {
+    content: "• ";
+    margin-right: 6px;
+  }
+  
+  .series-list a:hover {
+    padding-left: 12px;
+    color: #FF1995;
+  }
+  .site-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 56px 24px 48px;
+    margin-top: 80px;
+  }
+  
+  .footer-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  
+  .footer-label {
+    font-family: "lores-12", sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.8px;
+    color: #FF1995;
+    margin-bottom: 14px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "exo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+  }
+  
+  .footer-links a:hover {
+    color: #FF1995;
+    padding-left: 6px;
+  }
+  
+  .footer-note {
+    max-width: 900px;
+    margin: 40px auto 0;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+  }
