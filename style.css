@@ -42,6 +42,7 @@
     gap: 215px; /* distanza tra un link e un altro */
   }
   
+  
   .navlinks a {
     color: #ffffff;
     text-decoration: none;
@@ -53,9 +54,10 @@
     transition: color 0.2s ease;
   }
   
-  .navlinks a:hover {
-    color: #FF1995;
-  }
+  .navlinks a:hover,
+  .navlinks a.active {
+  color: #FF1995;  
+}
   
   /* titoli */
   .pagetitle {
@@ -66,7 +68,19 @@
     margin-left: 25%;
     margin-bottom: 54px;
   }
-  
+  .index-title{
+    font-family: "lores-12", sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 54px;
+  }
+  .intro-index{
+    text-align: center;
+    margin-bottom: 78px;
+  }
+
   .titlepink {
     color: #FF1995;
   }
@@ -201,7 +215,11 @@
     letter-spacing: 0.4px;
     transition: color 0.2s ease, padding-left 0.2s ease; 
   }
-  
+
+  .series-list li a.active {
+    color: #FF1995;
+  }
+
   .series-list a::before {
     content: "• ";
     margin-right: 6px;
@@ -261,3 +279,101 @@
     font-size: 0.8rem;
     color: rgba(255, 255, 255, 0.6);
   }
+
+  /* --- TABLET (sotto i 900px) --- */
+@media (max-width: 900px) {
+  /* Navbar più compatta */
+  .navbar {
+    padding: 1.5rem 2rem; /* da aumentare*/
+  }
+  .cards-grid,
+  .stories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 2rem;
+    gap: 1.5rem;
+  }
+
+  .navlinks {
+    gap: 2rem;
+  }
+
+  /* Pagine storie e personaggi: toglie gli spostamenti fissi a destra (es. margin-left: 50% o 25%) */
+  .pagetitle,
+  .testo,
+  .characters-section {
+    margin-left: 0;
+    max-width: 100%;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  /* Griglia card nella Home: 2 colonne su tablet */
+  .cards-grid,
+  .stories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 2rem;
+    gap: 1.5rem;
+  }
+}
+
+/* --- SMARTPHONE (sotto i 600px) --- */
+@media (max-width: 600px) {
+  /* Navbar su due righe o più stretta */
+  .navbar {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.25rem 1rem;
+  }
+
+  .navlinks {
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navlinks a {
+    font-size: 0.85rem;
+  }
+
+  /* Titoli pagina proporzionati allo schermo piccolo */
+  .pagetitle {
+    font-size: 1.8rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Testo e liste personaggi a tutta larghezza */
+  .testo,
+  .characters-section {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  /* Immagine storia affiancata (float): su schermo molto piccolo torna sopra al testo */
+  .story-thumb {
+    float: none;
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto 1.25rem auto;
+    display: block;
+  }
+
+  /* Griglia card nella Home: 1 colonna su smartphone */
+  .cards-grid,
+  .stories-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1.25rem;
+  }
+
+  /* Footer impilato */
+  .site-footer {
+    padding: 2.5rem 1.25rem;
+    margin-top: 3rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
