@@ -82,11 +82,17 @@
   }
 
   .titlepink {
+    
+    color: #FF1995;
+   
+  }
+  .titlepink a{
+    text-decoration: none;
     color: #FF1995;
   }
-  /* .titlepink a{
-  
-  }*/
+  .titlepink a:hover{
+    color: #ffffff;
+  }
   
   .titlewhite {
     color: #ffffff;
@@ -95,7 +101,9 @@
   .testo {
     margin-left: 50%; 
     max-width: 480px;
+    padding-bottom: 50px;
   }
+
   
   /* Contenitore principale */
   .container {
