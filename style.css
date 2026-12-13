@@ -21,11 +21,11 @@
     padding: 36px 80px 36px 55px;
   } 
   .home-logo-link {
-    padding: 36px 80px 36px 80px;
+    padding: 36px 80px 36px 20px;
     text-decoration: none;
   }
   .home-logo-img {
-    width: 112px;       
+    width: 300px;       
     height: auto;
     display: block;
     transition: transform 0.2s ease, opacity 0.2s ease;
