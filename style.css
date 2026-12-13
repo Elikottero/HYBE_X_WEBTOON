@@ -335,145 +335,155 @@ body {
 }
 
 /* =========================================
-   TABLET (sotto i 1000px)
+   TABLET (sotto i 1000px) - IMG SOPRA TESTO
    ========================================= */
-@media (max-width: 1000px) {
-  .navbar {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    max-width: 720px;
-    gap: 10px;
-    padding: 14px 24px;
-  }
-
-  .home-logo-link {
-    justify-content: center;
-    padding: 0;
-  }
-
-  .home-logo-img {
-    width: 180px;
-    margin: 0 auto;
-  }
-
-  .navlinks {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 28px;
-  }
-
-  .breadcrumb-nav {
-    margin-left: 0;
-    padding: 0 24px;
-    font-size: 15px;
-  }
-
-  .pagetitle,
-  .index-title {
-    font-size: 34px;
-    margin-left: 0;
-    padding: 0 24px;
-    margin-bottom: 28px;
-  }
-
-  .story-thumb {
-    width: 175px;
-    margin-left: 24px;
-    margin-right: 20px;
-  }
-
-  .testo {
-    max-width: none;
-    margin-left: 0;
-    padding: 0 32px 50px;
-  }
-
-  .characters-section {
-    margin-left: 0;
-    max-width: 100%;
-    padding: 0 24px;
-  }
-
-  .cards-row {
-    max-width: 484px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .cards-grid,
-  .stories-grid {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 0 24px;
-    gap: 20px;
-  }
-}
-
-/* =========================================
-   TELEFONI (sotto i 600px)
-   ========================================= */
-@media (max-width: 600px) {
-  .navbar {
-    max-width: 100%;
-    gap: 8px;
-    padding: 12px 16px;
-  }
-
-  .home-logo-img {
-    width: 150px;
-  }
-
-  .navlinks {
-    gap: 16px;
-  }
-
-  .navlinks a {
-    font-size: 14px;
-  }
-
-  .breadcrumb-nav {
-    padding: 0 16px;
-    font-size: 13px;
-  }
-
-  .pagetitle,
-  .index-title {
-    font-size: 24px;
-    padding: 0 16px 12px;
-    margin-bottom: 20px;
-    
-  }
-  .story-thumb {
-    width: 175px;
-    margin-left: 24px;
-    margin-right: 20px;
+   @media (max-width: 1000px) {
+    .navbar {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 720px;
+      gap: 10px;
+      padding: 14px 24px;
     }
-
+  
+    .home-logo-link {
+      justify-content: center;
+      padding: 0;
+    }
+  
+    .home-logo-img {
+      width: 180px;
+      margin: 0 auto;
+    }
+  
+    .navlinks {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+    }
+  
+    .breadcrumb-nav {
+      margin-left: 0;
+      padding: 0 24px;
+      font-size: 15px;
+    }
+  
+    .pagetitle,
+    .index-title {
+      font-size: 34px;
+      margin-left: 0;
+      padding: 0 24px;
+      margin-bottom: 28px;
+    }
+  
+    .story-thumb {
+      float: none;
+      display: block;
+      width: 240px;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto 24px;
+    }
+  
     .testo {
-    overflow: hidden;
-    max-width: none;
-    margin-left: 0;  
-    padding-left: 32px;
-    padding-right: 32px;
+      float: none;
+      clear: both;
+      overflow: visible;
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 32px 50px;
     }
-
-  .cards-row {
-    max-width: 100%;
+  
+    .characters-section {
+      margin-left: 0;
+      max-width: 100%;
+      padding: 0 24px;
+    }
+  
+    .cards-row {
+      max-width: 484px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .cards-grid,
+    .stories-grid {
+      grid-template-columns: repeat(2, 1fr);
+      padding: 0 24px;
+      gap: 20px;
+    }
   }
-
-  .cards-grid,
-  .stories-grid {
-    grid-template-columns: 1fr;
-    padding: 0 16px;
+  
+  /* =========================================
+     TELEFONI (sotto i 600px) - IMG SOPRA TESTO
+     ========================================= */
+  @media (max-width: 600px) {
+    .navbar {
+      max-width: 100%;
+      gap: 8px;
+      padding: 12px 16px;
+    }
+  
+    .home-logo-img {
+      width: 150px;
+    }
+  
+    .navlinks {
+      gap: 16px;
+    }
+  
+    .navlinks a {
+      font-size: 14px;
+    }
+  
+    .breadcrumb-nav {
+      padding: 0 16px;
+      font-size: 13px;
+    }
+  
+    .pagetitle,
+    .index-title {
+      font-size: 24px;
+      padding: 0 16px 12px;
+      margin-bottom: 20px;
+    }
+  
+    .story-thumb {
+      float: none;
+      display: block;
+      width: 200px;
+      max-width: 100%;
+      margin: 0 auto 20px;
+    }
+  
+    .testo,
+    .characters-section {
+      padding: 0 16px;
+    }
+  
+    .testo {
+      padding-bottom: 36px;
+    }
+  
+    .cards-row {
+      max-width: 100%;
+    }
+  
+    .cards-grid,
+    .stories-grid {
+      grid-template-columns: 1fr;
+      padding: 0 16px;
+    }
+  
+    .site-footer {
+      padding: 36px 16px;
+      margin-top: 48px;
+    }
+  
+    .footer-inner {
+      flex-direction: column;
+      gap: 28px;
+    }
   }
-
-  .site-footer {
-    padding: 36px 16px;
-    margin-top: 48px;
-  }
-
-  .footer-inner {
-    flex-direction: column;
-    gap: 28px;
-  }
-}
