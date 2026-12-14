@@ -15,7 +15,7 @@ body {
   line-height: 1.75;
 }
 
-/* Header */
+/* header */
 .navbar {
   display: flex;
   align-items: center;
@@ -67,7 +67,7 @@ body {
   color: #FF1995;
 }
 
-/* Breadcrumbs e titoli */
+
 .breadcrumb-nav {
   margin-left: 25%;
   margin-bottom: 8px;
@@ -130,23 +130,21 @@ body {
   color: #ffffff;
 }
 
-/* Contenitore principale */
+
 .container {
   max-width: 1100px;
   margin: 0 auto;
   padding: 20px 20px 80px;
 }
 
-/* Immagine e testo */
+
 .story-thumb {
   float: left;
   width: 280px;
   height: auto;
-  margin-left: 50%;
-  margin-right: 24px;
-  margin-bottom: 16px;
-}
-
+  margin-right: 20px;
+  margin-bottom: 10px;
+  }
 .testo {
   margin-left: 50%;
   max-width: 480px;
@@ -156,7 +154,7 @@ body {
 .testo a {
   color: #f3f4f6;
 }
-/* Card */
+/*card */
 .cards-row {
   display: flex;
   flex-wrap: wrap;
@@ -224,7 +222,7 @@ body {
   line-height: 1.45;
 }
 
-/* Sezione inferiore personaggi */
+/* sezione personaggi*/
 .characters-section {
   max-width: 680px;
   margin-left: 50%;
@@ -283,7 +281,7 @@ body {
   color: #FF1995;
 }
 
-/* Footer */
+/* footer */
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.25);
   padding: 56px 24px 48px;
@@ -334,9 +332,7 @@ body {
   color: rgba(255, 255, 255, 0.6);
 }
 
-/* =========================================
-   TABLET (sotto i 1000px) - IMG SOPRA TESTO
-   ========================================= */
+/* ipad*/
    @media (max-width: 1000px) {
     .navbar {
       flex-direction: column;
@@ -416,9 +412,7 @@ body {
     }
   }
   
-  /* =========================================
-     TELEFONI (sotto i 600px) - IMG SOPRA TESTO
-     ========================================= */
+  /*telefoni */
   @media (max-width: 600px) {
     .navbar {
       max-width: 100%;
@@ -448,6 +442,7 @@ body {
       font-size: 24px;
       padding: 0 16px 12px;
       margin-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.35);
     }
   
     .story-thumb {
